@@ -69,7 +69,7 @@ This ensures **full transparency and reproducibility**.
 
 ---
 
-## 📦 Data & Model Versioning with DVC
+##  Data & Model Versioning with DVC
 
 DVC enables:
 - Version control for large datasets
