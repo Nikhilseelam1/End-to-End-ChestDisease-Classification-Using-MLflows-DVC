@@ -1,6 +1,6 @@
-#  End-to-End Chest Disease Classification using MLflow & DVC
+#  End-to-End Chest Cancer Classification using MLflow & DVC
 
-An **industry-grade End-to-End Machine Learning project** that demonstrates how to build, track, version, and deploy a deep learning model for **Chest Disease Classification** using modern **MLOps tools** like **MLflow** and **DVC**.
+An **industry-grade End-to-End Machine Learning project** that demonstrates how to build, track, version, and deploy a deep learning model for **Chest Cancer Classification** using modern **MLOps tools** like **MLflow** and **DVC**.
 
 This project mirrors **real-world ML engineering workflows**, focusing on **reproducibility, experiment tracking, data versioning, and deployment readiness**.
 
