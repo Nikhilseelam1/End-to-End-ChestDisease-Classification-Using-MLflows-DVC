@@ -43,19 +43,6 @@ Each component is **modular, scalable, and configurable**.
 
 ---
 
-##  End-to-End ML Pipeline
-
-The system follows a structured pipeline approach:
-
-- Data ingestion and version control  
-- Data validation for quality assurance  
-- Image preprocessing and transformation  
-- Deep learning model training  
-- Experiment tracking with MLflow  
-- Model evaluation and selection  
-- REST API–based inference  
-
----
 
 ##  Experiment Tracking with MLflow
 
