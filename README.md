@@ -70,7 +70,7 @@ Every experiment can be reproduced reliably.
 
 ##  Deployment & Inference
 
-The trained model is exposed via a **Flask-based REST API**, enabling:
+The trained model is exposed via a **FastAPI-based REST API**, enabling:
 - Real-time predictions
 - Easy system integration
 - Production deployment readiness
@@ -88,7 +88,7 @@ The trained model is exposed via a **Flask-based REST API**, enabling:
 - DVC
 
 ### Backend & Utilities
-- Flask
+- Fastapi
 - NumPy, Pandas
 - Matplotlib, Seaborn
 - YAML Configuration
