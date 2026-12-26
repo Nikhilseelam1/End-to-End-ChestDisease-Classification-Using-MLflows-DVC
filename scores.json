@@ -1,4 +1,9 @@
 {
-    "loss": 0.0005601621815003455,
-    "accuracy": 1.0
+    "test_loss": 0.38452407717704773,
+    "test_accuracy": 0.9710144996643066,
+    "test_samples": 69,
+    "class_indices": {
+        "adenocarcinoma": 0,
+        "normal": 1
+    }
 }

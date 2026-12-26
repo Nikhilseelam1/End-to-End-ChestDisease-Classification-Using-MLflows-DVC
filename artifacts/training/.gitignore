@@ -1,1 +1,4 @@
-/model.h5
+# Ignore generated files except the trained model
+*
+!.gitignore
+!model.h5
